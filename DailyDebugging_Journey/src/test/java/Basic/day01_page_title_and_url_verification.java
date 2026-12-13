@@ -11,6 +11,10 @@ public class day01_page_title_and_url_verification {
         driver.manage().window().maximize();
         driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(15));
 
-        driver.get();
+        driver.get("https://the-internet.herokuapp.com/0");
+
+
+
+        driver.quit();
     }
 }
