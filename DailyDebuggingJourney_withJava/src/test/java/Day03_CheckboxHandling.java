@@ -1,5 +1,3 @@
-package Basic;
-
 import java.time.Duration;
 
 import org.openqa.selenium.By;
@@ -8,7 +6,7 @@ import org.openqa.selenium.WebElement;
 import org.openqa.selenium.edge.EdgeDriver;
 import org.testng.Assert;
 
-public class day03_login_authentication_flow {
+public class Day03_CheckboxHandling {
     public static void main(String[] args) throws InterruptedException {
         WebDriver driver = new EdgeDriver();
         driver.manage().window().maximize();

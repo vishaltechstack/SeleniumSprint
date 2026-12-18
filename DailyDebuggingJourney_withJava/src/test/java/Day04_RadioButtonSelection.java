@@ -1,5 +1,3 @@
-package Basic;
-
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
@@ -9,7 +7,7 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 
 import java.time.Duration;
 
-public class day04_single_and_multi_checkbox_selection {
+public class Day04_RadioButtonSelection {
 
     public static void main(String[] args) {
         // 1. Launch Chrome browser and maximize window

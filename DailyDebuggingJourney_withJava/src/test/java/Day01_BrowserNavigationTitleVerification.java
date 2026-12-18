@@ -1,5 +1,3 @@
-package Basic;
-
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
@@ -7,7 +5,7 @@ import org.openqa.selenium.edge.EdgeDriver;
 
 import java.time.Duration;
 
-public class day01_page_title_and_url_verification {
+public class Day01_BrowserNavigationTitleVerification {
     public static void main(String[] args) throws InterruptedException {
         WebDriver driver = new EdgeDriver();     // Initialize the EdgeDriver
         driver.manage().window().maximize();     // Maximize the browser window
