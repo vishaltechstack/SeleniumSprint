@@ -29,6 +29,7 @@ public class Day28_FileDownloadVerification {
         // 2. Launch Chrome with the configured options
         WebDriver driver = new ChromeDriver(options);
         driver.manage().window().maximize();
+        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(15));
 
         driver.get("https://the-internet.herokuapp.com/download");
 

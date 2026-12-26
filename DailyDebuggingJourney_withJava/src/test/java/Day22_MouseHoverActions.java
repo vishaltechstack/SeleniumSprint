@@ -4,6 +4,7 @@ import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.interactions.Actions;
 
+import java.time.Duration;
 import java.util.List;
 
 public class Day22_MouseHoverActions {
@@ -11,6 +12,7 @@ public class Day22_MouseHoverActions {
         // 1. Launch Chrome browser and maximize window
         WebDriver driver = new ChromeDriver();
         driver.manage().window().maximize();
+        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(15));
 
         // 2. Navigate to the Hovers page
         driver.get("https://the-internet.herokuapp.com/hovers");

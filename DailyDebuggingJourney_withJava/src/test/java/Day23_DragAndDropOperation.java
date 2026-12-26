@@ -4,11 +4,14 @@ import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.interactions.Actions;
 
+import java.time.Duration;
+
 public class Day23_DragAndDropOperation {
     public static void main(String[] args) {
         // 1. Launch Chrome browser and maximize window
         WebDriver driver = new ChromeDriver();
         driver.manage().window().maximize();
+        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(15));
 
         // 2. Navigate to the Drag and Drop page
         driver.get("https://the-internet.herokuapp.com/drag_and_drop");

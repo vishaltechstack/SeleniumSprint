@@ -12,6 +12,7 @@ public class Day16_ExplicitWaitHiddenElement {
         // 1. Launch Chrome browser and maximize window
         WebDriver driver = new ChromeDriver();
         driver.manage().window().maximize();
+        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(15));
 
         // 2. Navigate to the Dynamic Loading (Example 1) page
         driver.get("https://the-internet.herokuapp.com/dynamic_loading/1");

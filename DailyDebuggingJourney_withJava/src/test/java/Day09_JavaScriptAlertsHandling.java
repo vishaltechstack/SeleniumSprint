@@ -10,6 +10,7 @@ public class Day09_JavaScriptAlertsHandling {
         // 1. Launch Chrome browser and maximize window
         WebDriver driver = new ChromeDriver();
         driver.manage().window().maximize();
+        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(15));
 
         // 2. Navigate to the JavaScript Alerts page
         driver.get("https://the-internet.herokuapp.com/javascript_alerts");
