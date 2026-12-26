@@ -24,8 +24,13 @@ public class Day06_LoginAuthentication {
         loginButton.click();
 
         Thread.sleep(1000);
-        usernameInput.clear();
-        passwordInput.clear();
+
+        driver.navigate().refresh();
+//        usernameInput.clear();
+//        passwordInput.clear();
+//        loginButton.clear();
+//
+        Thread.sleep(2000);
         // 2. Enter correct credentials and click Login. Verify the green flash banner appears.
         WebElement username = driver.findElement(By.id("username"));
         username.sendKeys("tomsmith");
@@ -36,8 +41,11 @@ public class Day06_LoginAuthentication {
         WebElement login = driver.findElement(By.cssSelector("button[type='submit']"));
         login.click();
 
+        WebElement logout = driver.findElement(By.cssSelector("a[href='/logout']"));
+        logout.click();
 
-        Thread.sleep(3000);
+
+        Thread.sleep(5000);
         driver.quit();
     }
 }
